@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:30363d&height=150&text=Gustavo%20Henrick&fontColor=e6edf3&fontSize=42&fontAlignY=40&desc=Software%20Engineer%20%C2%B7%20POS,%20retail%20%26%20payments&descSize=17&descAlignY=68" width="100%" alt="Gustavo Henrick — Software Engineer · POS, retail & payments">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:30363d&height=150&text=Gustavo%20Henrick&fontColor=e6edf3&fontSize=42&fontAlignY=40&desc=Software%20Engineer%20%C2%B7%20POS,%20retail%20%26amp%3B%20payments&descSize=17&descAlignY=68" width="100%" alt="Gustavo Henrick — Software Engineer · POS, retail & payments">
 
 <div align="center">
 

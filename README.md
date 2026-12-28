@@ -2,7 +2,7 @@
 
 Backend and full stack developer in São Paulo, Brazil. Node.js, TypeScript, NestJS, React and Python.
 
-I work on the point-of-sale system of a major Brazilian retailer, through Diebold Nixdorf. I rewrote a part of the sale that is more than ten years old as a microservice, without changing anything for the cashier. I also built the tool that repeats the register tests, which used to take about a week by hand, and the end-to-end tests that run overnight on the back-office system. That code belongs to the company and its client, so you won't find it here.
+I work on the point-of-sale system of a major Brazilian retailer, through Diebold Nixdorf. I rewrote a part of the sale that is more than ten years old as a microservice, without changing anything for the cashier, and it already runs in some stores. I also built the tool that repeats the register tests, which used to take about a week by hand, and the end-to-end tests of the back-office system, part of which runs overnight on its own. That code belongs to the company and its client, so you won't find it here.
 
 On my own time I'm building an ordering system for food shops: an online menu with Pix payments, a shop dashboard, inventory and a WhatsApp assistant. The LLM understands the customer, and the code answers price and stock from the database. I build it with AI agents: one writes, another reviews, and I decide what gets in. It's in testing, and the repository is private for now.
 
